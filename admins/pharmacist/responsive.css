@@ -1,0 +1,346 @@
+/* Media Queries for Responsive Design */
+.container, menu, .menu-container, .dash-body, .sub-table, th,td, .filter-container, .btn-label, .btn-primary, .profile-container, .header-text, .input-text, .login-btn, .label-td, .close, body {
+    transition: all 4.02s ease-in-out;
+}
+html {
+    scroll-behavior: smooth;
+}
+@media screen and (max-width: 768px) {
+    /* Adjust the container layout for smaller screens */
+    .container {
+        flex-direction: column; /* Stack menu and body vertically */
+        padding: 0; /* Remove padding for better spacing */
+        width: calc(5% - 20px);
+    }
+    body {
+        padding: 10px;
+    }
+
+    .menu {
+        width: 50%; /* Full width for menu on small screens */
+        margin-left: 0px; /* Space between menu and body */
+        font-size: 10px; /* Slightly smaller font size */
+        overflow-x: auto;
+        flex-direction: column;
+        position: relative;
+    }
+    .menu-container{
+        width: calc(100% - 20px);
+        padding: auto;
+        margin: auto;
+    }
+
+    .dash-body {
+        /* width: 100%; Full width for dashboard body */
+        width: calc(100% - 20px);
+        padding: auto;
+        margin: auto;
+    }
+
+    /* Adjust table layout */
+    .sub-table {
+        width: 100%; /* Full width for tables */
+        font-size: 10px; /* Slightly smaller font size */
+        overflow-x: auto; /* Enable horizontal scrolling if necessary */
+    }
+
+    th, td {
+        padding: 8px; /* Reduced padding for table cells */
+        word-wrap: break-word; /* Allow text to break to fit */
+    }
+
+    .filter-container {
+        flex-direction: column; /* Stack filter items vertically */
+        align-items: center; /* Center filter items */
+        /* width: 100%; */
+        width: calc(100% - 20px);
+        padding: 0; /* Full width */
+        margin: 0;
+    }
+    .label-td{
+        padding: 5px; /* Full width */
+        margin: 0;
+        width: 100%;
+
+    }
+
+    /* Make input fields and buttons responsive */
+    .input-text {
+        width: 28%!important; /* Make input fields wider */
+        margin: 1px 0; /* Space between inputs */
+        padding: auto;
+        font-size: 9px;
+    }
+   
+
+    .btn-primary {
+        width: 25%; /* Make buttons wider */
+        margin-top: 2px; /* Space above buttons */
+        padding: 3px; /* Increase padding for touch targets */
+        font-size: 8px;
+    }
+    .btn-label{
+        width: 100%;
+        margin: auto; /* Make buttons wider */
+        padding: 0; /* Increase padding for touch targets */
+        font-size: 5px;
+    }
+    img{
+        width: 100%;
+        margin: auto;
+        padding: auto;
+    }
+    /* Reduce font size for smaller screens */
+    .table-headin {
+        font-size: 12px; /* Smaller header font size */
+    }
+    .heading-sub12{
+        font-size: 12px;
+    }
+
+    .profile-title {
+        font-size: 16px; /* Smaller profile title */
+    }
+
+    .profile-subtitle {
+        font-size: 12px; /* Smaller subtitle */
+    }
+    .menu-text {
+        font-size: 10px!important;
+        width: 100% ;
+        padding: auto;
+        margin: auto;
+    }
+    .menu-icon,.menu-btn,.menu-row{
+        padding: auto;
+        margin: auto;
+    }
+    .logout-btn {
+        font-size: 8px!important;
+        margin: auto;
+    }
+    .profile-container{
+        width: 100%;
+        margin: auto; /* Make buttons wider */
+        padding: auto; /* Increase padding for touch targets */
+    }
+}
+
+@media screen and (max-width: 480px),(max-width: 360px){
+            /* Adjust the container layout for smaller screens */
+    .container {
+        flex-direction: column; /* Stack menu and body vertically */
+        padding: 0; /* Remove padding for better spacing */
+        width: calc(1% - 500px);
+    }
+    body {
+        padding: 2px;
+    }
+
+    .menu {
+        width: 13%; /* Full width for menu on small screens */
+        margin-left: 0px; /* Space between menu and body */
+        font-size: 7px; /* Slightly smaller font size */
+        overflow-x: auto;
+        flex-direction: column;
+    }
+    .menu-container{
+        width: calc(70% - 20px);
+        padding: auto;
+        margin: auto;
+    }
+
+    .dash-body {
+        width: calc(100% - 20px);
+        padding: 0;
+        margin: 0;
+    }
+    /* Adjust table layout */
+    .sub-table {
+        width: 70%; /* Full width for tables */
+        font-size: 7px; /* Slightly smaller font size */
+        overflow-x: auto; /* Enable horizontal scrolling if necessary */
+    }
+
+    th, td {
+        padding: 4px; /* Reduced padding for table cells */
+        word-wrap: break-word; /* Allow text to break to fit */
+    }
+
+    .filter-container {
+        flex-direction: column; /* Stack filter items vertically */
+        align-items: center; /* Center filter items */
+        /* width: 100%; */
+        width: calc(2% - 20px);
+        padding: 0; /* Full width */
+        margin: 0;
+    }
+    .label-td{
+        padding: auto; /* Full width */
+        margin: 0;
+        width: 10%;
+
+    }
+
+    /* Make input fields and buttons responsive */
+    .input-text {
+        width: 22%!important; /* Make input fields wider */
+        margin: 1px 0; /* Space between inputs */
+        padding: auto;
+        font-size: 9px;
+    }
+   
+
+    .btn-primary {
+        width: 25%; /* Make buttons wider */
+        margin-top: 2px; /* Space above buttons */
+        padding: 3px; /* Increase padding for touch targets */
+        font-size: 8px;
+    }
+    .btn-label{
+        width: 100%;
+        margin: auto; /* Make buttons wider */
+        padding: 0; /* Increase padding for touch targets */
+        font-size: 5px;
+    }
+    img{
+        width: 100%;
+        margin: auto;
+        padding: auto;
+    }
+    /* Reduce font size for smaller screens */
+    .table-headin {
+        font-size: 12px; /* Smaller header font size */
+    }
+    .heading-sub12{
+        font-size: 12px;
+    }
+
+    .profile-title {
+        font-size: 16px; /* Smaller profile title */
+    }
+
+    .profile-subtitle {
+        font-size: 12px; /* Smaller subtitle */
+    }
+    .menu-text {
+        font-size: 10px!important;
+        width: 100% ;
+        padding: auto;
+        margin: auto;
+    }
+    .menu-icon,.menu-btn,.menu-row{
+        padding: auto;
+        margin: auto;
+    }
+    .logout-btn {
+        font-size: 8px!important;
+        margin: auto;
+    }
+    .profile-container{
+        width: 100%;
+        margin: auto; /* Make buttons wider */
+        padding: auto; /* Increase padding for touch targets */
+    }
+}
+
+@media screen and (max-width: 295px) {
+    .container {
+        flex-direction: column; /* Stack menu and body vertically */
+        padding: 0; /* Remove padding for better spacing */
+        width: calc(1% - 500px);
+    } 
+    .dash-body {
+        padding: 5px; /* Further reduced padding on very small screens */
+    }
+
+    th, td {
+        font-size: 5px; /* Smaller font size for better fit */
+    }
+
+    .table-headin {
+        font-size: 6px; /* Smaller header font size */
+    }
+
+    .menu-container {
+        font-size: 6px; /* Smaller menu font size */
+    }
+
+    .profile-title {
+        font-size: 8px; /* Smaller profile title */
+    }
+
+    .profile-subtitle {
+        font-size: 6px; /* Smaller subtitle */
+    }
+
+    .menu-btn {
+        padding: 6px; /* Increase button padding for touch targets */
+    }
+  
+    
+}
+@media screen and(max-width: 1440px){
+    .container {
+        width: calc(10% - 20px);
+    }
+    body {
+        padding: 10px;
+    }
+    .menu {
+        width: 100%; /* Full width for menu on small screens */
+        margin-left: 0px; /* Space between menu and body */
+        position: relative;
+    }
+    .menu-container{
+        width: calc(10% - 20px);
+        padding: auto;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        width: calc(100% - 20px);
+    } 
+    body {
+        padding: 10px;
+    }
+    .menu-container{
+        position: relative;
+        width: 100%;
+    }
+    .menu {
+        position: relative;
+        width: 40%;
+    }
+
+    .menu-row {
+        display: none; /* Hide menu rows by default */
+    }
+
+    .menu-container.active .menu-row {
+        display: table-row; /* Show menu rows when active */
+    }
+
+    .menu-toggle {
+        display: block;
+        padding: 5px;
+        background-color: #0A76D8;
+        color: white;
+        text-align: center;
+        cursor: pointer;
+        width:45%;
+        font-size: 12px;
+        font-family: fantasy;
+        margin-left: 30px;
+        border-radius: 3px;
+    }
+
+}
+.menu-container{
+    border-radius: 2px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 300px;
+}

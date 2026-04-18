@@ -1,0 +1,152 @@
+/* Responsive styles for specific screen widths */
+
+
+.container, .header-text, .input-text, .login-btn, .label-td, .close, body {
+    transition: all 3.02s ease-in-out;
+}
+/* 1700px and above */
+@media (min-width: 1700px) {
+    .container {
+        width: 70%;
+    }
+
+    .header-text {
+        font-size: 2rem;
+    }
+
+    .input-text, .login-btn {
+        font-size: 1.2rem;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* 1100px to 1699px */
+@media (min-width: 1100px) and (max-width: 1699px) {
+    .container {
+        width: 80%;
+    }
+
+    .header-text {
+        font-size: 1.8rem;
+    }
+
+    .input-text, .login-btn {
+        font-size: 1.1rem;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* 600px to 1099px */
+@media (min-width: 600px) and (max-width: 1099px) {
+    .container {
+        width: 90%;
+    }
+
+    .header-text {
+        font-size: 1.6rem;
+    }
+
+    .input-text, .login-btn {
+        font-size: 1rem;
+    }
+
+    table {
+        width: 100%;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* 450px to 599px */
+@media (min-width: 450px) and (max-width: 599px) {
+    .container {
+        width: 95%;
+    }
+
+    .header-text {
+        font-size: 1.4rem;
+    }
+
+    .input-text, .login-btn {
+        font-size: 0.9rem;
+    }
+
+    table {
+        width: 100%;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* 350px to 449px */
+@media (min-width: 350px) and (max-width: 449px) {
+    .container {
+        width: 100%;
+    }
+
+    .header-text {
+        font-size: 1.2rem;
+    }
+
+    .input-text, .login-btn {
+        font-size: 0.85rem;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    .label-td {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* 254px to 349px */
+@media (min-width: 254px) and (max-width: 349px) {
+    .container {
+        width: 100%;
+    }
+
+    .header-text {
+        font-size: 1rem;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    .input-text, .login-btn {
+        font-size: 0.75rem;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    .label-td {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .login-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .close {
+        font-size: 1.5rem;
+    }
+}
+

@@ -1,0 +1,163 @@
+Responsive Styles
+.container, .header-text, .input-text, .login-btn, .label-td, .close, body {
+    transition: all 3.02s ease-in-out;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* 1700px and above */
+@media (min-width: 1700px) {
+    .popup {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 1.2rem;
+    }
+
+    th, td {
+        font-size: 1.2rem;
+    }
+}
+
+/* 1100px to 1699px */
+@media (min-width: 1100px) and (max-width: 1699px) {
+    .popup {
+        width: 70%;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 1.1rem;
+    }
+
+    th, td {
+        font-size: 1.1rem;
+    }
+}
+
+/* 850px to 1099px */
+@media (min-width: 850px) and (max-width: 1099px) {
+    .popup {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 1rem;
+    }
+
+    th, td {
+        font-size: 1rem;
+    }
+}
+
+/* 600px to 849px */
+@media (min-width: 600px) and (max-width: 849px) {
+    .popup {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 0.95rem;
+    }
+
+    th, td {
+        font-size: 0.95rem;
+    }
+}
+
+/* 450px to 599px */
+@media (min-width: 450px) and (max-width: 599px) {
+    .popup {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 0.9rem;
+    }
+
+    th, td {
+        font-size: 0.9rem;
+    }
+}
+
+/* 345px to 449px */
+@media (min-width: 345px) and (max-width: 449px) {
+    .popup {
+        width: 50%;
+    }
+
+    h1 {
+        font-size: 0.8rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 0.85rem;
+    }
+
+    th, td {
+        font-size: 0.85rem;
+    }
+
+    input[type="search"] {
+        margin-right: 2px;
+    }
+
+    .highlight {
+        background-color: #1969AA;
+        color: white;
+    }
+}
+
+/* 200px to 344px */
+@media (min-width: 200px) and (max-width: 344px) {
+    .popup {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    input[type="search"], .login-btn {
+        font-size: 0.8rem;
+    }
+
+    th, td {
+        font-size: 0.8rem;
+    }
+
+    input[type="search"] {
+        margin-right: 5px;
+    }
+
+    .highlight {
+        background-color: #1969AA;
+        color: white;
+    }
+}
+
+@media (max-width: 600px) {
+    input[type="search"] {
+        width: 100%;
+    }
+}
